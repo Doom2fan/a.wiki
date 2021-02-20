@@ -1,1 +1,1 @@
-Welcome to the a wiki!
+a
